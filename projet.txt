@@ -1,1 +1,7 @@
+<<<<<<< HEAD
+ version finale après résolution:
 Ligne modifiée sur master - version principale
+=======
++ajout depuis la branche deature:
+Ligne modifiée sur feature-calcul - calculatrice
+>>>>>>> feature-calcul
